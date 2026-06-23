@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Explicitly allow search engines to crawl the favicon and image folders
+User-agent: Googlebot
+Allow: /favicon.png
+Allow: /img/
+
+User-agent: Googlebot-Image
+Allow: /favicon.png
+Allow: /img/

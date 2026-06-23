@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <title data-i18n="title">Fibra Tecnologia - Soluções em Sistemas de Transporte da Informação</title>
+    <meta name="description" content="Fibra Tecnologia - Soluções avançadas em Sistemas de Transporte da Informação (STI), cabeamento estruturado e redes de fibra óptica.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css?v=2.0.0">
+    <link rel="icon" href="https://www.fibratecnologia.com.br/favicon.png" type="image/png">
+</head>
+
+<body class="dark-theme">
+
+    <header id="siteHeader">
+        <div class="nav-container">
+            <div class="logo-wrapper">
+                <img class="logo" src="img/logo/logo_empresa.png" alt="Logo Fibra Tecnologia">
+            </div>
+
+            <nav class="main-nav">
+                <!-- Menu Links -->
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="active" data-i18n="nav.home">Home</a></li>
+                    <li><a href="#institucional" data-i18n="nav.about">Sobre</a></li>
+                    <li><a href="#servicos" data-i18n="nav.services">Serviços</a></li>
+                    <li><a href="#parceiros-sessao" data-i18n="nav.partners">Parceiros</a></li>
+                    <li><a href="#contato" data-i18n="nav.contact">Contato</a></li>
+                </ul>
+
+                <!-- Ações do Header: Seletor de Idiomas, Botão de Tema & Hamburger -->
+                <div class="header-actions">
+                    <!-- Seletor de Idiomas -->
+                    <div class="language-selector">
+                        <button id="langSelectBtn" class="lang-select-btn" aria-label="Selecionar idioma" data-i18n-aria="langSelectBtn">
+                            <span id="activeFlag" class="flag-emoji">🇧🇷</span>
+                            <span id="activeLangText" class="lang-text">PT</span>
+                            <svg class="chevron-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </button>
+                        <div class="lang-dropdown" id="langDropdown">
+                            <button class="lang-option active" data-lang="pt">
+                                <span class="flag-emoji">🇧🇷</span> Português
+                            </button>
+                            <button class="lang-option" data-lang="en">
+                                <span class="flag-emoji">🇺🇸</span> English
+                            </button>
+                            <button class="lang-option" data-lang="es">
+                                <span class="flag-emoji">🇪🇸</span> Español
+                            </button>
+                        </div>
+                    </div>
+
+                    <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">
+                        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707.707M12 8a4 4 0 100 8 4 4 0 000-8z" />
+                        </svg>
+                        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                        </svg>
+                    </button>
+
+                    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu de navegação">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+
+        <nav class="secondary-nav">
+            <div class="secondary-nav-container">
+                <a href="#s-infra">
+                    <svg class="sec-nav-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                        <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                        <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                        <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                    </svg>
+                    <span data-i18n="nav.s1">Infraestrutura de TI e Redes</span>
+                </a>
+                <a href="#s-telecom">
+                    <svg class="sec-nav-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                    </svg>
+                    <span data-i18n="nav.s2">Telecomunicações e Transporte de Dados</span>
+                </a>
+                <a href="#s-energia">
+                    <svg class="sec-nav-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="7" width="16" height="10" rx="2" ry="2"></rect>
+                        <line x1="22" y1="11" x2="22" y2="13"></line>
+                    </svg>
+                    <span data-i18n="nav.s3">Energia Crítica para TI e Telecom</span>
+                </a>
+                <a href="#s-eletrica">
+                    <svg class="sec-nav-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                    </svg>
+                    <span data-i18n="nav.s4">Engenharia Elétrica, Aterramento e SPDA</span>
+                </a>
+                <a href="#s-seguranca">
+                    <svg class="sec-nav-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                    <span data-i18n="nav.s5">Segurança Eletrônica e Infraestrutura Condominial</span>
+                </a>
+                <a href="#s-automacao">
+                    <svg class="sec-nav-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A5.5 5.5 0 0 0 12.5 3 5.5 5.5 0 0 0 7 8.5c0 1.3.5 2.6 1.5 3.5.8.8 1.3 1.5 1.5 2.5"></path>
+                        <line x1="9" y1="18" x2="15" y2="18"></line>
+                        <line x1="10" y1="22" x2="14" y2="22"></line>
+                    </svg>
+                    <span data-i18n="nav.s6">Automação e Design Luminotécnico</span>
+                </a>
+                <a href="#s-altura">
+                    <svg class="sec-nav-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M8 3L1 21h22L16 9l-4 8-4-14z"></path>
+                    </svg>
+                    <span data-i18n="nav.s7">Engenharia de Acesso e Trabalhos em Altura</span>
+                </a>
+                <a href="#s-ppci">
+                    <svg class="sec-nav-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+                        <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+                        <path d="M9 11l2 2 4-4"></path>
+                    </svg>
+                    <span data-i18n="nav.s8">PPCI e Serviços de SST</span>
+                </a>
+            </div>
+        </nav>
+
+    </header>
+<!-- Fiber Optic Scroll Progress Indicator -->
+    <div class="fiber-scroll" id="fiberScroll">
+        <div class="fiber-track-container">
+            <div class="fiber-track">
+                <div class="fiber-light"></div>
+                    <div class="fiber-pulse"></div>
+                <div class="fiber-pulse"></div>
+                <div class="fiber-pulse"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Hero / Home -->
+    <section id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text-block">
+                <span class="hero-tagline" data-i18n="hero.tagline">Fibra Tecnologia</span>
+                <h1 data-i18n="hero.title">Conectando <span class="highlight">tecnologia, energia</span> e infraestrutura.</h1>
+                <p data-i18n="hero.description">Sediada em Porto Alegre/RS, desenvolvemos soluções em TI, Telecomunicações, Energia e Engenharia, criando infraestruturas de alta performance, segurança e confiabilidade para empresas e operações críticas.</p>
+                <div class="hero-buttons">
+                    <a href="#contato" class="btn btn-primary-action" data-i18n="hero.btn_quote">Solicitar Orçamento</a>
+                    <a href="#servicos" class="btn btn-secondary-action" data-i18n="hero.btn_services">Nossos Serviços</a>
+                </div>
+                <div class="badges">
+                    <span class="badge"><i class="badge-dot"></i> <span data-i18n="hero.badge_cft">Equipe CFT & CREA</span></span>
+                    <span class="badge"><i class="badge-dot"></i> <span data-i18n="hero.badge_fiber">Redes Ópticas</span></span>
+                    <span class="badge"><i class="badge-dot"></i> <span data-i18n="hero.badge_cabling">Cabeamento Estruturado</span></span>
+                    <span class="badge"><i class="badge-dot"></i> <span data-i18n="hero.badge_electrical">Engenharia Elétrica</span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <section id="institucional">
+        <div class="container">
+            <span class="section-tag" data-i18n="about.tag">Quem Somos</span>
+            <h2 class="section-title" data-i18n="about.title">A Empresa</h2>
+            <p class="empresa-texto" data-i18n="about.desc">A Fibra Tecnologia é especializada em soluções integradas de Tecnologia da Informação, Telecomunicações, Energia, Automação, Segurança e Engenharia, oferecendo projetos, implantação, manutenção e suporte técnico especializado.<br><br>Atuamos com infraestrutura tecnológica e ambientes críticos, desenvolvendo soluções personalizadas que garantem conectividade, eficiência operacional, segurança e alta disponibilidade.<br><br>Nossa experiência contempla redes corporativas, redes óptica e metálica, transporte de dados, sistemas de energia ininterrupta para TI e Telecom, aterramento e SPDA, automação, segurança eletrônica e serviços especializados em acesso em altura.<br><br>Com profissionais qualificados e foco em excelência técnica, seguimos normas e boas práticas para entregar soluções confiáveis, seguras e preparadas para a evolução dos nossos clientes.</p>
+
+            <div class="grid-institucional">
+                <div class="card card-neon">
+                    <div class="card-icon">
+                        <svg class="icon-svg" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+                    </div>
+                    <h3 data-i18n="about.mission_title">Missão</h3>
+                    <p data-i18n="about.mission_desc">Entregar soluções integradas em Tecnologia, Telecomunicações, Energia, Automação e Engenharia, com excelência técnica, inovação e segurança, proporcionando infraestrutura confiável, eficiente e preparada para os desafios dos nossos clientes.</p>
+                </div>
+                <div class="card card-neon">
+                    <div class="card-icon">
+                        <svg class="icon-svg" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                    </div>
+                    <h3 data-i18n="about.vision_title">Visão</h3>
+                    <p data-i18n="about.vision_desc">Ser referência em infraestrutura tecnológica e engenharia aplicada, reconhecida pela qualidade, inovação e capacidade de entregar soluções que conectam, protegem e impulsionam negócios.</p>
+                </div>
+                <div class="card card-neon">
+                    <div class="card-icon">
+                        <svg class="icon-svg" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    </div>
+                    <h3 data-i18n="about.values_title">Valores e Princípios</h3>
+                    <ul class="valores-list">
+                        <li data-i18n="about.value_excellence"><strong>Excelência e Confiabilidade</strong>: Entregar soluções com qualidade, desempenho e segurança.</li>
+                        <li data-i18n="about.value_safety"><strong>Segurança e Responsabilidade</strong>: Atuar com compromisso, seguindo normas e boas práticas.</li>
+                        <li data-i18n="about.value_innovation"><strong>Inovação e Tecnologia</strong>: Buscar soluções inteligentes e eficientes para o futuro.</li>
+                        <li data-i18n="about.value_commitment"><strong>Compromisso com o Cliente</strong>: Construir parcerias com proximidade, agilidade e resultados.</li>
+                        <li data-i18n="about.value_ethics"><strong>Ética e Colaboração</strong>: Valorizar transparência, respeito e trabalho em equipe.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos">
+        <div class="container">
+            <span class="section-tag" data-i18n="services.tag">O que fazemos</span>
+            <h2 class="section-title" data-i18n="services.title">Nossas Soluções</h2>
+            <p class="servicos-intro" data-i18n="services.intro">A Fibra Tecnologia oferece soluções integradas em TI, Energia, Telecomunicações, Segurança, Automação e Engenharia, garantindo infraestrutura confiável, alta disponibilidade e suporte especializado.</p>
+
+            <!-- Solução 1 -->
+            <div class="servico-item" id="s-infra">
+                <div class="slider-container" data-autoplay="true">
+                    <div class="slider-wrapper">
+                        <img class="slide-img img1" src="img/servicos/cabeamento1.jpg" style="display:block" alt="Instalação profissional de rack de cabeamento estruturado">
+                        <img class="slide-img img1" src="img/servicos/cabeamento2.jpg" alt="Organização minuciosa de cabos de rede e conectores RJ45">
+                        <img class="slide-img img1" src="img/servicos/cabeamento3.jpg" alt="Sistemas de cabeamento estruturado finalizado e certificado em rack">
+                    </div>
+                    <button class="btn-slide btn-prev" aria-label="Slide anterior">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <button class="btn-slide btn-next" aria-label="Próximo slide">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                    <div class="slider-dots"></div>
+                </div>
+                <div class="servico-content">
+                    <span class="servico-num">01</span>
+                    <h3 data-i18n="services.s1_title">Infraestrutura de TI e Redes</h3>
+                    <p data-i18n="services.s1_desc">Projetos e implantação de redes corporativas de alto desempenho. Inclui dimensionamento de servidores, roteadores, switches, firewalls, redes Wi-Fi corporativas, cabeamento estruturado e redes ópticas compactas POL (Passive Optical LAN).</p>
+                    <div class="servico-buttons">
+                        <a href="#contato" class="btn-solicitar" data-i18n="services.btn_quote">Solicitar Orçamento</a>
+                        <button class="btn-action-spec" data-modal="modal-infra" data-i18n="services.btn_spec">Especificações Técnicas</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Solução 2 -->
+            <div class="servico-item alternate-row" id="s-telecom">
+                <div class="servico-content">
+                    <span class="servico-num">02</span>
+                    <h3 data-i18n="services.s2_title">Telecomunicações e Transporte de Dados</h3>
+                    <p data-i18n="services.s2_desc">Engenharia e infraestrutura de transporte de dados. Atuamos na implantação, configuração e manutenção de redes ópticas de alta capacidade (Backbone, DWDM, Metro Ethernet e xPON) e interconexão de Data Centers. Especialidade em emendas por fusão de precisão e testes de certificação com OTDR, Power Meter, gerador de potência e microscópio óptico.</p>
+                    <div class="servico-buttons">
+                        <a href="#contato" class="btn-solicitar" data-i18n="services.btn_quote">Solicitar Orçamento</a>
+                        <button class="btn-action-spec" data-modal="modal-telecom" data-i18n="services.btn_spec">Especificações Técnicas</button>
+                    </div>
+                </div>
+                <div class="slider-container" data-autoplay="true">
+                    <div class="slider-wrapper">
+                        <img class="slide-img img2" src="img/servicos/fibra1.jpg" style="display:block" alt="Técnico especializado realizando fusão de fibra óptica">
+                        <img class="slide-img img2" src="img/servicos/fibra2.jpg" alt="Organização de cabos de fibra óptica em caixa de emenda aérea">
+                        <img class="slide-img img2" src="img/servicos/fibra3.jpg" alt="Equipamento de teste OTDR para certificação de enlaces ópticos">
+                        <img class="slide-img img2" src="img/servicos/fibra4.jpg" alt="Preparação e lançamento de cabos de fibra óptica em campo">
+                        <img class="slide-img img2" src="img/servicos/fibra5.jpg" alt="Conectores de fibra óptica em painel distribuidor interno óptico (DIO)">
+                    </div>
+                    <button class="btn-slide btn-prev" aria-label="Slide anterior">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <button class="btn-slide btn-next" aria-label="Próximo slide">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                    <div class="slider-dots"></div>
+                </div>
+            </div>
+
+            <!-- Solução 3 -->
+            <div class="servico-item" id="s-energia">
+                <div class="slider-container" data-autoplay="true">
+                    <div class="slider-wrapper">
+                        <img class="slide-img img3" src="img/servicos/vistoria1.jpg" style="display:block" alt="Vistoria técnica detalhada em rack de telecomunicações">
+                        <img class="slide-img img3" src="img/servicos/vistoria2.jpg" alt="Inspeção visual em estação de transmissão externa (site)">
+                        <img class="slide-img img3" src="img/servicos/vistoria3.jpg" alt="Análise de armário e cabos de distribuição externa">
+                        <img class="slide-img img3" src="img/servicos/vistoria4.jpg" alt="Verificação de disjuntores e alimentação elétrica em painel técnico">
+                        <img class="slide-img img3" src="img/servicos/vistoria5.jpg" alt="Inspeção detalhada de conectores e cablagem do distribuidor">
+                        <img class="slide-img img3" src="img/servicos/vistoria6.jpg" alt="Avaliação de layout físico e espaço disponível no rack">
+                        <img class="slide-img img3" src="img/servicos/vistoria7.jpg" alt="Inspeção de barra de aterramento e cabeamento de proteção">
+                    </div>
+                    <button class="btn-slide btn-prev" aria-label="Slide anterior">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <button class="btn-slide btn-next" aria-label="Próximo slide">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                    <div class="slider-dots"></div>
+                </div>
+                <div class="servico-content">
+                    <span class="servico-num">03</span>
+                    <h3 data-i18n="services.s3_title">Energia Crítica para TI e Telecom</h3>
+                    <p data-i18n="services.s3_desc">Sistemas de energia ininterrupta para proteção de ambientes críticos e de missão crítica. Dimensionamento, instalação e manutenção de sistemas -48VDC, nobreaks (UPS) de grande porte, grupos geradores, inversores, bancos de baterias e infraestrutura elétrica estabilizada.</p>
+                    <div class="servico-buttons">
+                        <a href="#contato" class="btn-solicitar" data-i18n="services.btn_quote">Solicitar Orçamento</a>
+                        <button class="btn-action-spec" data-modal="modal-energia" data-i18n="services.btn_spec">Especificações Técnicas</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Solução 4 -->
+            <div class="servico-item alternate-row" id="s-eletrica">
+                <div class="servico-content">
+                    <span class="servico-num">04</span>
+                    <h3 data-i18n="services.s4_title">Engenharia Elétrica, Aterramento e SPDA</h3>
+                    <p data-i18n="services.s4_desc">Soluções completas em engenharia de energia. Elaboração de projetos elétricos, execução de instalações e adequações industriais, implantação de sistemas de aterramento, proteção contra descargas atmosféricas (SPDA) e emissão de laudos técnicos e as-built.</p>
+                    <div class="servico-buttons">
+                        <a href="#contato" class="btn-solicitar" data-i18n="services.btn_quote">Solicitar Orçamento</a>
+                        <button class="btn-action-spec" data-modal="modal-eletrica" data-i18n="services.btn_spec">Especificações Técnicas</button>
+                    </div>
+                </div>
+                <div class="slider-container" data-autoplay="true">
+                    <div class="slider-wrapper">
+                        <img class="slide-img img4" src="img/servicos/eletrica1.jpg" style="display:block" alt="Instalação e manutenção de engenharia elétrica predial e industrial">
+                        <img class="slide-img img4" src="img/servicos/eletrica2.jpg" alt="Painéis elétricos e comandos industriais de alta precisão">
+                        <img class="slide-img img4" src="img/servicos/eletrica3.jpg" alt="Equipamentos de proteção SPDA e PPCI homologados">
+                    </div>
+                    <button class="btn-slide btn-prev" aria-label="Slide anterior">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <button class="btn-slide btn-next" aria-label="Próximo slide">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                    <div class="slider-dots"></div>
+                </div>
+            </div>
+
+            <!-- Solução 5 -->
+            <div class="servico-item" id="s-seguranca">
+                <div class="slider-container" data-autoplay="true">
+                    <div class="slider-wrapper">
+                        <img class="slide-img img5" src="img/servicos/infra1.jpg" style="display:block" alt="Gestão completa e manutenção central de infraestrutura predial">
+                        <img class="slide-img img5" src="img/servicos/infra2.jpg" alt="Sistemas de CFTV e controle de acesso integrado de alta segurança">
+                        <img class="slide-img img5" src="img/servicos/infra3.jpg" alt="Infraestrutura de TI com cabeamento estruturado e automação predial">
+                    </div>
+                    <button class="btn-slide btn-prev" aria-label="Slide anterior">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <button class="btn-slide btn-next" aria-label="Próximo slide">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                    <div class="slider-dots"></div>
+                </div>
+                <div class="servico-content">
+                    <span class="servico-num">05</span>
+                    <h3 data-i18n="services.s5_title">Segurança Eletrônica e Infraestrutura Condominial</h3>
+                    <p data-i18n="services.s5_desc">Sistemas avançados de monitoramento e proteção patrimonial. Projetos integrados de CFTV IP de alta definição, sistemas de controle de acesso inteligente, alarmes perimetrais e soluções de infraestrutura tecnológica especializada para condomínios residenciais e comerciais.</p>
+                    <div class="servico-buttons">
+                        <a href="#contato" class="btn-solicitar" data-i18n="services.btn_quote">Solicitar Orçamento</a>
+                        <button class="btn-action-spec" data-modal="modal-seguranca" data-i18n="services.btn_spec">Especificações Técnicas</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Solução 6 -->
+            <div class="servico-item alternate-row" id="s-automacao">
+                <div class="servico-content">
+                    <span class="servico-num">06</span>
+                    <h3 data-i18n="services.s6_title">Automação e Design Luminotécnico</h3>
+                    <p data-i18n="services.s6_desc">Desenvolvimento de ambientes inteligentes e conectados. Projetos de automação residencial, predial e industrial perfeitamente integrados a sistemas de iluminação inteligente (luminotécnica), focando em eficiência energética, conforto, personalização e redução de custos operacionais.</p>
+                    <div class="servico-buttons">
+                        <a href="#contato" class="btn-solicitar" data-i18n="services.btn_quote">Solicitar Orçamento</a>
+                        <button class="btn-action-spec" data-modal="modal-automacao" data-i18n="services.btn_spec">Especificações Técnicas</button>
+                    </div>
+                </div>
+                <div class="slider-container" data-autoplay="true">
+                    <div class="slider-wrapper">
+                        <img class="slide-img img6" src="img/servicos/automacao1.jpg" style="display:block" alt="Automação predial e iluminação arquitetural inteligente">
+                        <img class="slide-img img6" src="img/servicos/automacao2.jpg" alt="Integração de motores e processos automatizados">
+                        <img class="slide-img img6" src="img/servicos/automacao3.jpg" alt="Eficiência energética e design luminotécnico integrado">
+                    </div>
+                    <button class="btn-slide btn-prev" aria-label="Slide anterior">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <button class="btn-slide btn-next" aria-label="Próximo slide">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                    <div class="slider-dots"></div>
+                </div>
+            </div>
+
+            <!-- Solução 7 -->
+            <div class="servico-item" id="s-altura">
+                <div class="slider-container" data-autoplay="true">
+                    <div class="slider-wrapper">
+                        <img class="slide-img img7" src="img/servicos/acesso1.jpg" style="display:block" alt="Trabalho em altura com alpinismo industrial e segurança">
+                        <img class="slide-img img7" src="img/servicos/acesso2.jpg" alt="Manutenção de fachadas elevadas sem andaimes">
+                        <img class="slide-img img7" src="img/servicos/acesso3.jpg" alt="Inspeção técnica e instalação elétrica externa vertical">
+                        <img class="slide-img img7" src="img/servicos/acesso4.jpg" alt="Inspeção técnica e instalação elétrica externa vertical">
+                    </div>
+                    <button class="btn-slide btn-prev" aria-label="Slide anterior">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <button class="btn-slide btn-next" aria-label="Próximo slide">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                    <div class="slider-dots"></div>
+                </div>
+                <div class="servico-content">
+                    <span class="servico-num">07</span>
+                    <h3 data-i18n="services.s7_title">Engenharia de Acesso e Trabalhos em Altura</h3>
+                    <p data-i18n="services.s7_desc">Serviços especializados em locais de difícil acesso, instalações de equipamentos e manutenção em torres de telecomunicações, manutenção em fachadas , estruturas, linhas de vida fixa e móvel , com o uso de técnicas de acesso por cordas.</p>
+                    <div class="servico-buttons">
+                        <a href="#contato" class="btn-solicitar" data-i18n="services.btn_quote">Solicitar Orçamento</a>
+                        <button class="btn-action-spec" data-modal="modal-altura" data-i18n="services.btn_spec">Especificações Técnicas</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Solução 8 -->
+            <div class="servico-item alternate-row" id="s-ppci">
+                <div class="servico-content">
+                    <span class="servico-num">08</span>
+                    <h3 data-i18n="services.s8_title">PPCI e Serviços de SST</h3>
+                    <p data-i18n="services.s8_desc">Consultoria técnica e execução de soluções em Segurança e Saúde do Trabalho. Elaboração e adequação de Projetos de Proteção e Combate a Incêndio (PPCI), desenvolvimento de PGR (Programa de Gerenciamento de Riscos), PCMSO, avaliações detalhadas de riscos ocupacionais e laudos de conformidade.</p>
+                    <div class="servico-buttons">
+                        <a href="#contato" class="btn-solicitar" data-i18n="services.btn_quote">Solicitar Orçamento</a>
+                        <button class="btn-action-spec" data-modal="modal-ppci" data-i18n="services.btn_spec">Especificações Técnicas</button>
+                    </div>
+                </div>
+                <div class="slider-container" data-autoplay="true">
+                    <div class="slider-wrapper">
+                        <img class="slide-img img8" src="img/servicos/circuito1.jpg" style="display:block" alt="Switches e modems ópticos ativos em rack de cliente">
+                        <img class="slide-img img8" src="img/servicos/circuito2.jpg" alt="Equipamentos ativos de roteamento corporativo configurados">
+                        <img class="slide-img img8" src="img/servicos/circuito3.jpg" alt="Cabos de rede RJ45 conectados em portas gigabit de switch">
+                        <img class="slide-img img8" src="img/servicos/circuito4.jpg" alt="Instalação de equipamento transmissor ou antena receptora">
+                        <img class="slide-img img8" src="img/servicos/circuito5.jpg" alt="Técnico verificando o funcionamento físico da infraestrutura">
+                        <img class="slide-img img8" src="img/servicos/circuito6.jpg" alt="Monitores e telas do centro de gerência de redes (NOC)">
+                    </div>
+                    <button class="btn-slide btn-prev" aria-label="Slide anterior">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <button class="btn-slide btn-next" aria-label="Próximo slide">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                    <div class="slider-dots"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parceiros & Clientes Ticker -->
+    <section id="parceiros-sessao">
+        <!-- Zonas de Detecção de Velocidade Invisíveis (Speed Zones) -->
+        <div class="speed-zone zone-left" aria-hidden="true"></div>
+        <div class="speed-zone zone-right" aria-hidden="true"></div>
+        <div class="container">
+            <span class="section-tag text-center" data-i18n="partners.tag">Nossos Parceiros</span>
+            <h2 class="section-title text-center" data-i18n="partners.title">Quem confia na Fibra</h2>
+        </div>
+            
+            <!-- Ticker 1: Da direita para a esquerda -->
+            <div class="ticker-container">
+                <div class="ticker-track">
+                    <!-- Grupo 1 -->
+                    <div class="ticker-group">
+                        <a href="https://www.vivo.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/vivo.jpg" alt="Vivo"></div></a>
+                        <a href="https://www.vtal.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/vtal.jpg" alt="V.tal"></div></a>
+                        <a href="https://www.oi.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/oi.jpg" alt="Oi"></div></a>
+                        <a href="https://www.brdigital.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/brdigital.jpg" alt="BR Digital"></div></a>
+                        <a href="https://www.antel.com.uy" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/antel.jpg" alt="Antel"></div></a>
+                        <a href="https://web.asn.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/asn.jpg" alt="ASN"></div></a>
+                        <a href="https://ix.com.ar" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/header_ix.jpg" alt="IX.br"></div></a>
+                        <a href="https://www.icomon.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/icomon.jpg" alt="Icomon"></div></a>
+                        <a href="javascript:void(0);" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/sultech.jpg" alt="Sultech"></div></a>
+                        <a href="http://www.marconitelecom.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/marconi.jpg" alt="Marconi"></div></a>
+                        <a href="https://www.mmtelecomunicacoes.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/mm.jpg" alt="MM"></div></a>
+                        <a href="https://www.zopone.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/zopone.jpg" alt="Zopone"></div></a>
+                        <a href="https://www.facebook.com/cetptelecomunicacoes1/" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/cetp.jpg" alt="CETP"></div></a>
+                        <a href="https://www.mynetwork.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/mynetwork.jpg" alt="MyNetwork"></div></a>
+                        <a href="javascript:void(0);" style="cursor: default;" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/joel.jpg" alt="Joel"></div></a>
+
+                        <a href="javascript:void(0);" style="cursor: default;" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/baronesa.jpg" alt="Baronesa"></div></a>
+                        <a href="https://br.linkedin.com/company/egt-do-brasil-tecnology-partners" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/egt.jpg" alt="ETG"></div></a>
+                        <a href="https://www.linkedin.com/in/rafael-vidor-gomes-b195103b4?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/rvg.jpg" alt="RVG"></div></a>
+                        <a href="https://www.vivo.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/vivo_alt.jpg" alt="Vivo"></div></a>
+                        <a href="https://www.phoenixtower.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/oip_1.jpg" alt="Parceiro"></div></a>
+                        <a href="https://seabornnetworks.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/oip_2.jpg" alt="Parceiro"></div></a>
+                        <a href="https://eleadatacenters.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/oip_3.jpg" alt="Parceiro"></div></a>
+                        <a href="https://www.dttelecom.com.br" style="cursor: default;" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_7.jpg" alt="Parceiro"></div></a>
+                        <a href="https://associacaocomercialpoa.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_1.jpg" alt="Parceiro"></div></a>
+                        <a href="https://copelmi.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_2.jpg" alt="Parceiro"></div></a>
+                        <a href="javascript:void(0);" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_3.jpg" alt="Parceiro"></div></a>
+                        <a href="https://www.zaffari.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_4.jpg" alt="Parceiro"></div></a>
+                        <a href="https://isabela.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_5.jpg" alt="Parceiro"></div></a>
+                        <a href="https://www.ipsulpoa.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_6.jpg" alt="Parceiro"></div></a>
+                       
+                        
+                        
+                        
+                       
+                       
+                    </div>
+                    <!-- Grupo 2 (Cópia idêntica para efeito infinito) -->
+                    <div class="ticker-group" aria-hidden="true">
+                        <a href="https://www.vivo.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/vivo.jpg" alt="Vivo"></div></a>
+                        <a href="https://www.vtal.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/vtal.jpg" alt="V.tal"></div></a>
+                        <a href="https://www.oi.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/oi.jpg" alt="Oi"></div></a>
+                        <a href="https://www.brdigital.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/brdigital.jpg" alt="BR Digital"></div></a>
+                        <a href="https://www.antel.com.uy" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/antel.jpg" alt="Antel"></div></a>
+                        <a href="https://web.asn.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/asn.jpg" alt="ASN"></div></a>
+                        <a href="https://ix.com.ar" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/header_ix.jpg" alt="IX.br"></div></a>
+                        <a href="https://www.icomontecnologia.com.br/o"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/icomon.jpg" alt="Icomon"></div></a>
+                        <a href="javascript:void(0);" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/sultech.jpg" alt="Sultech"></div></a>
+                        <a href="http://www.marconitelecom.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/marconi.jpg" alt="Marconi"></div></a>
+                        <a href="https://www.mmtelecomunicacoes.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/mm.jpg" alt="MM"></div></a>
+                        <a href="https://www.zopone.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/zopone.jpg" alt="Zopone"></div></a>
+                        <a href="https://www.facebook.com/cetptelecomunicacoes1/" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/cetp.jpg" alt="CETP"></div></a>
+                        <a href="https://www.mynetwork.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/mynetwork.jpg" alt="MyNetwork"></div></a>
+                        <a href="javascript:void(0);" style="cursor: default;" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/joel.jpg" alt="Joel"></div></a>
+                        
+                        <a href="javascript:void(0);" style="cursor: default;" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/baronesa.jpg" alt="Baronesa"></div></a>
+                        <a href="https://br.linkedin.com/company/egt-do-brasil-tecnology-partners" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/egt.jpg" alt="ETG"></div></a>
+                        <a href="https://www.linkedin.com/in/rafael-vidor-gomes-b195103b4?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/rvg.jpg" alt="RVG"></div></a>
+                        <a href="https://www.vivo.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/vivo_alt.jpg" alt="Vivo"></div></a>
+                        <a href="https://www.phoenixtower.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/oip_1.jpg" alt="Parceiro"></div></a>
+                        <a href="https://seabornnetworks.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/oip_2.jpg" alt="Parceiro"></div></a>
+                        <a href="https://eleadatacenters.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/oip_3.jpg" alt="Parceiro"></div></a>
+                        <a href="https://www.dttelecom.com.br" style="cursor: default;" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_7.jpg" alt="Parceiro"></div></a>
+                        <a href="https://associacaocomercialpoa.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_1.jpg" alt="Parceiro"></div></a>
+                        <a href="https://copelmi.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_2.jpg" alt="Parceiro"></div></a>
+                        <a href="javascript:void(0);" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_3.jpg" alt="Parceiro"></div></a>
+                        <a href="https://www.zaffari.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_4.jpg" alt="Parceiro"></div></a>
+                        <a href="https://isabela.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_5.jpg" alt="Parceiro"></div></a>
+                        <a href="https://www.ipsulpoa.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_6.jpg" alt="Parceiro"></div></a>
+                      
+                        
+                        
+                        
+                        
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ticker 2: Da esquerda para a direita -->
+            <div class="ticker-container reverse">
+                <div class="ticker-track">
+                    <!-- Grupo 1 -->
+                    <div class="ticker-group">
+                        <a href="https://www.vivo.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/vivo.jpg" alt="Vivo"></div></a>
+                        <a href="https://www.vtal.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/vtal.jpg" alt="V.tal"></div></a>
+                        <a href="https://www.oi.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/oi.jpg" alt="Oi"></div></a>
+                        <a href="https://www.brdigital.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/brdigital.jpg" alt="BR Digital"></div></a>
+                        <a href="https://www.antel.com.uy" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/antel.jpg" alt="Antel"></div></a>
+                        <a href="https://web.asn.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/asn.jpg" alt="ASN"></div></a>
+                        <a href="https://ix.com.ar" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/header_ix.jpg" alt="IX.br"></div></a>
+                        <a href="https://www.icomon.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/icomon.jpg" alt="Icomon"></div></a>
+                        <a href="javascript:void(0);" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/sultech.jpg" alt="Sultech"></div></a>
+                        <a href="http://www.marconitelecom.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/marconi.jpg" alt="Marconi"></div></a>
+                        <a href="https://www.mmtelecomunicacoes.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/mm.jpg" alt="MM"></div></a>
+                        <a href="https://www.zopone.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/zopone.jpg" alt="Zopone"></div></a>
+                        <a href="https://www.facebook.com/cetptelecomunicacoes1/" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/cetp.jpg" alt="CETP"></div></a>
+                        <a href="https://www.mynetwork.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/mynetwork.jpg" alt="MyNetwork"></div></a>
+                        <a href="javascript:void(0);" style="cursor: default;" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/joel.jpg" alt="Joel"></div></a>
+                       
+                        <a href="javascript:void(0);" style="cursor: default;" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/baronesa.jpg" alt="Baronesa"></div></a>
+                        <a href="https://br.linkedin.com/company/egt-do-brasil-tecnology-partners" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/egt.jpg" alt="ETG"></div></a>
+                        <a href="https://www.linkedin.com/in/rafael-vidor-gomes-b195103b4?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/rvg.jpg" alt="RVG"></div></a>
+                        <a href="https://www.vivo.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/vivo_alt.jpg" alt="Vivo"></div></a>
+                        <a href="https://www.phoenixtower.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/oip_1.jpg" alt="Parceiro"></div></a>
+                        <a href="https://seabornnetworks.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/oip_2.jpg" alt="Parceiro"></div></a>
+                        <a href="https://eleadatacenters.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/oip_3.jpg" alt="Parceiro"></div></a>
+                        <a href="https://www.dttelecom.com.br" style="cursor: default;" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_7.jpg" alt="Parceiro"></div></a>
+                        <a href="https://associacaocomercialpoa.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_1.jpg" alt="Parceiro"></div></a>
+                        <a href="https://copelmi.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_2.jpg" alt="Parceiro"></div></a>
+                        <a href="javascript:void(0);" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_3.jpg" alt="Parceiro"></div></a>
+                        <a href="https://www.zaffari.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_4.jpg" alt="Parceiro"></div></a>
+                        <a href="https://isabela.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_5.jpg" alt="Parceiro"></div></a>
+                        <a href="https://www.ipsulpoa.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_6.jpg" alt="Parceiro"></div></a>
+                        
+                       
+                        
+                        
+                        
+                    </div>
+                    <!-- Grupo 2 (Cópia idêntica para efeito infinito) -->
+                    <div class="ticker-group" aria-hidden="true">
+                        <a href="https://www.vivo.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/vivo.jpg" alt="Vivo"></div></a>
+                        <a href="https://www.vtal.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/vtal.jpg" alt="V.tal"></div></a>
+                        <a href="https://www.oi.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/oi.jpg" alt="Oi"></div></a>
+                        <a href="https://www.brdigital.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/brdigital.jpg" alt="BR Digital"></div></a>
+                        <a href="https://www.antel.com.uy" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/antel.jpg" alt="Antel"></div></a>
+                        <a href="https://web.asn.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/asn.jpg" alt="ASN"></div></a>
+                        <a href="https://ix.com.ar" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/header_ix.jpg" alt="IX.br"></div></a>
+                        <a href="https://www.icomon.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/icomon.jpg" alt="Icomon"></div></a>
+                        <a href="javascript:void(0);" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/sultech.jpg" alt="Sultech"></div></a>
+                        <a href="http://www.marconitelecom.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/marconi.jpg" alt="Marconi"></div></a>
+                        <a href="https://www.mmtelecomunicacoes.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/mm.jpg" alt="MM"></div></a>
+                        <a href="https://www.zopone.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/zopone.jpg" alt="Zopone"></div></a>
+                        <a href="https://www.facebook.com/cetptelecomunicacoes1/" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/cetp.jpg" alt="CETP"></div></a>
+                        <a href="https://www.mynetwork.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/mynetwork.jpg" alt="MyNetwork"></div></a>
+                        <a href="javascript:void(0);" style="cursor: default;" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/joel.jpg" alt="Joel"></div></a>
+                        
+                        <a href="javascript:void(0);" style="cursor: default;" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/baronesa.jpg" alt="Baronesa"></div></a>
+                        <a href="https://br.linkedin.com/company/egt-do-brasil-tecnology-partners" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/egt.jpg" alt="ETG"></div></a>
+                        <a href="https://www.linkedin.com/in/rafael-vidor-gomes-b195103b4?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/rvg.jpg" alt="RVG"></div></a>
+                        <a href="https://www.vivo.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/vivo_alt.jpg" alt="Vivo"></div></a>
+                        <a href="https://www.phoenixtower.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/oip_1.jpg" alt="Parceiro"></div></a>
+                        <a href="https://seabornnetworks.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/oip_2.jpg" alt="Parceiro"></div></a>
+                        <a href="https://eleadatacenters.com" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/oip_3.jpg" alt="Parceiro"></div></a>
+                        <a href="https://www.dttelecom.com.br" style="cursor: default;" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_7.jpg" alt="Parceiro"></div></a>
+                        <a href="https://associacaocomercialpoa.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_1.jpg" alt="Parceiro"></div></a>
+                        <a href="https://copelmi.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_2.jpg" alt="Parceiro"></div></a>
+                        <a href="javascript:void(0);" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_3.jpg" alt="Parceiro"></div></a>
+                        <a href="https://www.zaffari.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_4.jpg" alt="Parceiro"></div></a>
+                        <a href="https://isabela.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_5.jpg" alt="Parceiro"></div></a>
+                        <a href="https://www.ipsulpoa.com.br" target="_blank" class="ticker-logo"><div class="ticker-logo-inner"><img class="partner-logo" src="img/clientes/parceiro_wa_6.jpg" alt="Parceiro"></div></a>
+
+                        
+                    
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato">
+        <div class="container">
+            <span class="section-tag" data-i18n="contact.tag">Contato</span>
+            <h2 class="section-title" data-i18n="contact.title">Fale Conosco</h2>
+            
+            <div class="contato-wrapper">
+                <!-- Informações de Contato -->
+                <div class="info-contato card-neon">
+                    <h3 data-i18n="contact.channels_title">Canais de Atendimento</h3>
+                    <p class="contato-info-desc" data-i18n="contact.channels_desc">Localizada estrategicamente em Porto Alegre - RS, facilitando o deslocamento para obras e atendimentos rápidos de emergência.</p>
+                    
+                    <div class="contato-channels">
+                        <a href="https://api.whatsapp.com/send?phone=555130620040" target="_blank" class="channel-item">
+                            <span class="icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                            </span>
+                            <div>
+                                <strong data-i18n="contact.whatsapp_biz">Telefone / WhatsApp Business</strong>
+                                <span class="channel-link">+55 51 3062-0040</span>
+                            </div>
+                        </a>
+                        <a href="https://api.whatsapp.com/send?phone=555130620040" target="_blank" class="channel-item">
+                            <span class="icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+                            </span>
+                            <div>
+                                <strong data-i18n="contact.support_emergency">Suporte Técnico Emergencial 24/7</strong>
+                                <p class="channel-desc" data-i18n="contact.support_emergency_desc">Nossa equipe está disponível 24 horas por dia, 7 dias por semana, para atendimento de ocorrências e situações emergenciais.</p>
+                                <span class="channel-link">+55 51 3062-0040</span>
+                            </div>
+                        </a>
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=comercial@fibratecnologia.com.br" target="_blank" class="channel-item">
+                            <span class="icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </span>
+                            <div>
+                                <strong data-i18n="contact.email_biz">E-mail Comercial</strong>
+                                <span class="channel-link">comercial@fibratecnologia.com.br</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/company/fibra-tecnologia" class="social-icon" target="_blank" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                        <a href="https://www.facebook.com/fibra.tecnologia" class="social-icon" target="_blank" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+                        </a>
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=comercial@fibratecnologia.com.br" class="social-icon" target="_blank" aria-label="Enviar E-mail">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Formulário de Contato Moderno -->
+                <div class="form-contato-container card-neon">
+                    <h3 data-i18n="contact.form_title">Envie uma Mensagem</h3>
+                    <form id="contactForm" novalidate>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label for="form-name" data-i18n="contact.label_name">Nome Completo</label>
+                                <input type="text" id="form-name" data-i18n-placeholder="contact.placeholder_name" placeholder="Digite seu nome" required>
+                                <span class="error-msg">Por favor, insira seu nome completo</span>
+                            </div>
+                            <div class="input-group">
+                                <label for="form-email" data-i18n="contact.label_email">E-mail Corporativo</label>
+                                <input type="email" id="form-email" data-i18n-placeholder="contact.placeholder_email" placeholder="nome@empresa.com" required>
+                                <span class="error-msg">Por favor, insira um e-mail válido</span>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label for="form-subject" data-i18n="contact.label_subject">Assunto</label>
+                            <input type="text" id="form-subject" data-i18n-placeholder="contact.placeholder_subject" placeholder="Ex: Orçamento de Fusão Óptica" required>
+                            <span class="error-msg">O assunto é obrigatório</span>
+                        </div>
+                        <div class="input-group">
+                            <label for="form-message" data-i18n="contact.label_message">Mensagem</label>
+                            <textarea id="form-message" rows="5" data-i18n-placeholder="contact.placeholder_message" placeholder="Descreva brevemente sua infraestrutura ou necessidade de serviço..." required></textarea>
+                            <span class="error-msg">A mensagem não pode ficar vazia</span>
+                        </div>
+                        <button type="submit" class="btn btn-submit">
+                            <span class="btn-text" data-i18n="contact.btn_submit">Enviar Mensagem</span>
+                            <span class="btn-spinner"></span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Mapa Integrado -->
+            <div class="map-box mt-4">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3455.8736386617916!2d-51.188527784886276!3d-29.983061281904714!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95197a039186bbe5%3A0x765ddf21fce84c8e!2sAv.%20Jos%C3%A9%20Alo%C3%ADsio%20Filho%2C%20595%20-%20Bloco%3A%20H%20Ap.%20529%20-%20Humait%C3%A1%2C%20Porto%20Alegre%20-%20RS%2C%2090250-180!5e0!3m2!1spt-BR!2sbr!4v1585588188849!5m2!1spt-BR!2sbr" 
+                width="100%" height="100%" frameborder="0" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-about">
+                <h4>FIBRA TECNOLOGIA</h4>
+                <p data-i18n="footer.about_desc">Tecnologia, Energia e Telecomunicações com segurança, eficiência e alta disponibilidade para o seu negócio.</p>
+                <div class="footer-cft">
+                    <span class="badge-cft" data-i18n="footer.cft">REGISTRO CFT/CREA ATIVO</span>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer.nav_title">Navegação</h4>
+                <ul>
+                    <li><a href="#home" data-i18n="nav.home">Home</a></li>
+                    <li><a href="#institucional" data-i18n="nav.about">Sobre</a></li>
+                    <li><a href="#servicos" data-i18n="nav.services">Serviços</a></li>
+                    <li><a href="#parceiros-sessao" data-i18n="nav.partners">Parceiros</a></li>
+                    <li><a href="#contato" data-i18n="nav.contact">Contato</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer.systems_title">Sistemas</h4>
+                <ul>
+                    <li><a href="https://mail.google.com/mail/?view=cm&fs=1&to=comercial@fibratecnologia.com.br" target="_blank" data-i18n="footer.webmail">Acesso Webmail</a></li>
+                    <li><a href="#contato" data-i18n="footer.support">Suporte Técnico</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer.rights">&copy; <span id="currentYear">2026</span> Fibra Tecnologia. Todos os direitos reservados.</p>
+            <p data-i18n="footer.city">Porto Alegre / RS</p>
+        </div>
+    </footer>
+
+    <!-- Modais de Especificações Técnicas (Serviços) -->
+    <!-- Modal 1: Infraestrutura -->
+    <div id="modal-infra" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar modal">&times;</button>
+            <div class="modal-header">
+                <span class="modal-num">01</span>
+                <h3 data-i18n="modals.m1_title">Infraestrutura de TI e Redes</h3>
+            </div>
+            <p class="modal-desc" data-i18n="modals.m1_desc">Projetos e montagem construtiva de cabeamento estruturado e organização de salas de equipamentos.</p>
+            
+            <div class="modal-tabs">
+                <button class="modal-tab-btn active" data-tab="specs" data-i18n="modals.tab_specs">Especificações</button>
+                <button class="modal-tab-btn" data-tab="details" data-i18n="modals.tab_details">Como Fazemos</button>
+            </div>
+
+            <div class="modal-tab-content active" data-tab-content="specs">
+                <div class="modal-grid">
+                    <div class="modal-col">
+                        <h5 data-i18n="modals.m1_c1_title">Cabeamento Estruturado</h5>
+                        <ul>
+                            <li data-i18n="modals.m1_c1_i1">Redes Cat5e, Cat6 e Cat6A em conformidade com as normas ANSI/TIA-568 e ABNT NBR 14565.</li>
+                            <li data-i18n="modals.m1_c1_i2">Certificação de canais com certificadores Fluke Networks DSX-8000.</li>
+                            <li data-i18n="modals.m1_c1_i3">Organização meticulosa de cabos de rede e conectores RJ45.</li>
+                        </ul>
+                    </div>
+                    <div class="modal-col">
+                        <h5 data-i18n="modals.m1_c2_title">Organização e Racks</h5>
+                        <ul>
+                            <li data-i18n="modals.m1_c2_i1">Montagem de racks padrão 19 polegadas com organizadores de cabos de alta densidade.</li>
+                            <li data-i18n="modals.m1_c2_i2">Layout de salas de telecomunicações corporativas e encaminhamento em calhas.</li>
+                            <li data-i18n="modals.m1_c2_i3">Identificação e etiquetagem padronizada de patch panels e tomadas de rede.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-tab-content" data-tab-content="details">
+                <div class="modal-details-body">
+                    <p data-i18n="modals.m1_details_text">Nossa abordagem para infraestrutura de TI e redes corporativas baseia-se em engenharia de alta performance e organização. Realizamos o levantamento e mapeamento físico das instalações, dimensionando racks de padrão 19 polegadas, encaminhamentos por eletrocalhas e calhas aramadas. Executamos a passagem e conectorização de cabos de rede de categorias avançadas como Cat5e, Cat6 e Cat6A, utilizando patch panels integrados e organizadores de cabos de alta densidade. Por fim, todos os canais são 100% testados e certificados com equipamento Fluke Networks DSX-8000, garantindo o atendimento às normas ANSI/TIA-568 e ABNT NBR 14565.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Telecom e Dados -->
+    <div id="modal-telecom" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar modal">&times;</button>
+            <div class="modal-header">
+                <span class="modal-num">02</span>
+                <h3 data-i18n="modals.m2_title">Telecomunicações e Transporte de Dados</h3>
+            </div>
+            <p class="modal-desc" data-i18n="modals.m2_desc">Construção de redes ópticas e ativação lógica de circuitos de dados corporativos de alta velocidade.</p>
+            
+            <div class="modal-tabs">
+                <button class="modal-tab-btn active" data-tab="specs" data-i18n="modals.tab_specs">Especificações</button>
+                <button class="modal-tab-btn" data-tab="details" data-i18n="modals.tab_details">Como Fazemos</button>
+            </div>
+
+            <div class="modal-tab-content active" data-tab-content="specs">
+                <div class="modal-grid">
+                    <div class="modal-col">
+                        <h5 data-i18n="modals.m2_c1_title">Redes Ópticas e Fusión</h5>
+                        <ul>
+                            <li data-i18n="modals.m2_c1_i1">Lançamento aéreo (auto-sustentado) e subterrâneo (dutos) de cabos ópticos SM e MM.</li>
+                            <li data-i18n="modals.m2_c1_i2">Emenda por fusão óptica através de máquinas digitais com alinhamento pelo núcleo.</li>
+                            <li data-i18n="modals.m2_c1_i3">Montagem de caixas de emenda óptica (CEO) e distribuidores ópticos (DIO).</li>
+                        </ul>
+                    </div>
+                    <div class="modal-col">
+                        <h5 data-i18n="modals.m2_c2_title">Equipamentos e Testes</h5>
+                        <ul>
+                            <li data-i18n="modals.m2_c2_i1">Localização de falhas e certificação de atenuações através de OTDR e Power Meter.</li>
+                            <li data-i18n="modals.m2_c2_i2">Instalação física e configuração de switches Metro Ethernet e roteadores de borda.</li>
+                            <li data-i18n="modals.m2_c2_i3">Configuração de VLANs, rotas estáticas e ativação de links corporativos (Last Mile).</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-tab-content" data-tab-content="details">
+                <div class="modal-details-body">
+                    <p data-i18n="modals.m2_details_text">Atuamos na infraestrutura óptica de ponta a ponta. Realizamos o lançamento aéreo e subterrâneo de cabos ópticos monomodo (SM) e multimodo (MM) em redes públicas e privadas. Dispomos de equipes qualificadas para fusão óptica com máquinas de precisão por alinhamento de núcleo. Executamos montagens de Distribuidores Internos Ópticos (DIO) e Caixas de Emenda (CEO) para atendimento de links dedicados e interconexão de Data Centers. Nossos testes abrangem reflectometria óptica (OTDR), medição de potência (Power Meter) e inspeção microscópica, garantindo links com atenuação mínima.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3: Energia Crítica -->
+    <div id="modal-energia" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar modal">&times;</button>
+            <div class="modal-header">
+                <span class="modal-num">03</span>
+                <h3 data-i18n="modals.m3_title">Energia Crítica para TI e Telecom</h3>
+            </div>
+            <p class="modal-desc" data-i18n="modals.m3_desc">Soluções e projetos para garantir energia contínua e segura para sistemas críticos de tecnologia.</p>
+            
+            <div class="modal-tabs">
+                <button class="modal-tab-btn active" data-tab="specs" data-i18n="modals.tab_specs">Especificações</button>
+                <button class="modal-tab-btn" data-tab="details" data-i18n="modals.tab_details">Como Fazemos</button>
+            </div>
+
+            <div class="modal-tab-content active" data-tab-content="specs">
+                <div class="modal-grid">
+                    <div class="modal-col">
+                        <h5 data-i18n="modals.m3_c1_title">Sistemas de Energia</h5>
+                        <ul>
+                            <li data-i18n="modals.m3_c1_i1">Dimensionamento e instalação de nobreaks senoidais de alta disponibilidade.</li>
+                            <li data-i18n="modals.m3_c1_i2">Implantação de retificadores de corrente contínua e inversores para sistemas de Telecom.</li>
+                            <li data-i18n="modals.m3_c1_i3">Montagem de bancos de baterias estacionárias e sistemas de carga inteligentes.</li>
+                        </ul>
+                    </div>
+                    <div class="modal-col">
+                        <h5 data-i18n="modals.m3_c2_title">Proteção e Quadros</h5>
+                        <ul>
+                            <li data-i18n="modals.m3_c2_i1">Adequação de quadros de distribuição de energia com disjuntores e DPS específicos.</li>
+                            <li data-i18n="modals.m3_c2_i2">Sistemas de transferência automática de energia (QTA) e paralelismo.</li>
+                            <li data-i18n="modals.m3_c2_i3">Sistemas de monitoramento remoto de autonomia e saúde das baterias.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-tab-content" data-tab-content="details">
+                <div class="modal-details-body">
+                    <p data-i18n="modals.m3_details_text">Projetos e implantação de soluções para proteção e continuidade da operação em ambientes críticos de missão crítica. Dimensionamos e instalamos nobreaks (UPS) senoidais de grande porte com arquitetura redundante, sistemas de retificação e corrente contínua em -48VDC, inversores e bancos de baterias estacionárias seladas ou ventiladas. Implementamos quadros elétricos de bypass manual e automático para manutenção sem interrupção da carga, integrando sistemas de monitoramento remoto de temperatura, autonomia e estado de saúde de cada elemento acumulador.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 4: Engenharia Elétrica -->
+    <div id="modal-eletrica" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar modal">&times;</button>
+            <div class="modal-header">
+                <span class="modal-num">04</span>
+                <h3 data-i18n="modals.m4_title">Engenharia Elétrica, Aterramento e SPDA</h3>
+            </div>
+            <p class="modal-desc" data-i18n="modals.m4_desc">Projetos elétricos industriais e prediais focados em segurança, proteção contra descargas e conformidade técnica.</p>
+            
+            <div class="modal-tabs">
+                <button class="modal-tab-btn active" data-tab="specs" data-i18n="modals.tab_specs">Especificações</button>
+                <button class="modal-tab-btn" data-tab="details" data-i18n="modals.tab_details">Como Fazemos</button>
+            </div>
+
+            <div class="modal-tab-content active" data-tab-content="specs">
+                <div class="modal-grid">
+                    <div class="modal-col">
+                        <h5 data-i18n="modals.m4_c1_title">Instalações e Quadros</h5>
+                        <ul>
+                            <li data-i18n="modals.m4_c1_i1">Instalações elétricas residenciais, comerciais e industriais de força e comandos.</li>
+                            <li data-i18n="modals.m4_c1_i2">Montagem and manutenção de painéis elétricos industriais com conformidade NR-10.</li>
+                            <li data-i18n="modals.m4_c1_i3">Emissão de laudos de instalações elétricas e recolhimento de ART.</li>
+                        </ul>
+                    </div>
+                    <div class="modal-col">
+                        <h5 data-i18n="modals.m4_c2_title">SPDA e Aterramento</h5>
+                        <ul>
+                            <li data-i18n="modals.m4_c2_i1">Projetos e adequação de Sistemas de Proteção contra Descargas Atmosféricas (SPDA).</li>
+                            <li data-i18n="modals.m4_c2_i2">Construção e vistoria de malhas de aterramento técnico e proteção operacional.</li>
+                            <li data-i18n="modals.m4_c2_i3">Medição de resistência de aterramento e emissão de laudos de SPDA.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-tab-content" data-tab-content="details">
+                <div class="modal-details-body">
+                    <p data-i18n="modals.m4_details_text">Executamos projetos elétricos completos para indústria e comércio em conformidade com as normas vigentes, como a NR-10 e NBR 5410. Realizamos montagens de painéis de distribuição de força, comandos elétricos e adequação de circuitos para cargas críticas. Desenvolvemos projetos e adequações de Sistemas de Proteção contra Descargas Atmosféricas (SPDA) externos e internos, com malhas de aterramento técnico estruturado, além de ensaios de resistência e continuidade elétrica com emissão de laudo técnico homologado e ART do CREA.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 5: Segurança Eletrônica -->
+    <div id="modal-seguranca" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar modal">&times;</button>
+            <div class="modal-header">
+                <span class="modal-num">05</span>
+                <h3 data-i18n="modals.m5_title">Segurança Eletrônica e Infraestrutura Condominial</h3>
+            </div>
+            <p class="modal-desc" data-i18n="modals.m5_desc">Gestão integrada de segurança inteligente e infraestrutura para condomínios e empresas.</p>
+            
+            <div class="modal-tabs">
+                <button class="modal-tab-btn active" data-tab="specs" data-i18n="modals.tab_specs">Especificações</button>
+                <button class="modal-tab-btn" data-tab="details" data-i18n="modals.tab_details">Como Fazemos</button>
+            </div>
+
+            <div class="modal-tab-content active" data-tab-content="specs">
+                <div class="modal-grid">
+                    <div class="modal-col">
+                        <h5 data-i18n="modals.m5_c1_title">Segurança Eletrônica</h5>
+                        <ul>
+                            <li data-i18n="modals.m5_c1_i1">Sistemas de CFTV profissional com gravação local/nuvem e inteligência artificial.</li>
+                            <li data-i18n="modals.m5_c1_i2">Controle de acesso por biometria, reconhecimento facial, cartões e tags RFID.</li>
+                            <li data-i18n="modals.m5_c1_i3">Sistemas de alarmes integrados com sensores perimetrais e de barreira.</li>
+                        </ul>
+                    </div>
+                    <div class="modal-col">
+                        <h5 data-i18n="modals.m5_c2_title">Infraestrutura Condominial</h5>
+                        <ul>
+                            <li data-i18n="modals.m5_c2_i1">Preventivas e corretivas em sistemas elétricos prediais e bombas de recalque.</li>
+                            <li data-i18n="modals.m5_c2_i2">Integração de centrais de interfonia, portaria virtual e sistemas de combate a incêndio.</li>
+                            <li data-i18n="modals.m5_c2_i3">Manutenção física predial geral e rotinas de atendimento rápido de emergências.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-tab-content" data-tab-content="details">
+                <div class="modal-details-body">
+                    <p data-i18n="modals.m5_details_text">Integramos tecnologias avançadas para proteção perimetral e controle de acesso predial. Implantamos CFTV IP de alta definição com recursos de análise de vídeo inteligente (inteligência artificial), gravação redundante e monitoramento por software. Configuramos controle de acesso biométrico, facial e por tags RFID integrados a catracas, cancelas e portas magnéticas. Desenvolvemos soluções de automação e cabeamento estruturado dedicadas a condomínios verticais e horizontais, otimizando a segurança e o suporte.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 6: Automação -->
+    <div id="modal-automacao" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar modal">&times;</button>
+            <div class="modal-header">
+                <span class="modal-num">06</span>
+                <h3 data-i18n="modals.m6_title">Automação e Design Luminotécnico</h3>
+            </div>
+            <p class="modal-desc" data-i18n="modals.m6_desc">Projetos inteligentes de integração residencial e comercial associados a iluminação arquitetural eficiente.</p>
+            
+            <div class="modal-tabs">
+                <button class="modal-tab-btn active" data-tab="specs" data-i18n="modals.tab_specs">Especificações</button>
+                <button class="modal-tab-btn" data-tab="details" data-i18n="modals.tab_details">Como Fazemos</button>
+            </div>
+
+            <div class="modal-tab-content active" data-tab-content="specs">
+                <div class="modal-grid">
+                    <div class="modal-col">
+                        <h5 data-i18n="modals.m6_c1_title">Automação e Controle</h5>
+                        <ul>
+                            <li data-i18n="modals.m6_c1_i1">Integração de climatização, áudio/vídeo e segurança em interfaces unificadas.</li>
+                            <li data-i18n="modals.m6_c1_i2">Automação residencial, predial e industrial com controle inteligente de dispositivos.</li>
+                            <li data-i18n="modals.m6_c1_i3">Programação de cenários inteligentes para redução de custos e aumento de conforto.</li>
+                        </ul>
+                    </div>
+                    <div class="modal-col">
+                        <h5 data-i18n="modals.m6_c2_title">Luminotécnico e LED</h5>
+                        <ul>
+                            <li data-i18n="modals.m6_c2_i1">Projetos de iluminação arquitetural interna e externa baseados em LED de alta eficiência.</li>
+                            <li data-i18n="modals.m6_c2_i2">Desenho luminotécnico para valorização estética de fachadas e interiores.</li>
+                            <li data-i18n="modals.m6_c2_i3">Cálculo luminotécnico digital para conformidade com normas de conforto visual.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-tab-content" data-tab-content="details">
+                <div class="modal-details-body">
+                    <p data-i18n="modals.m6_details_text">Criamos ambientes inteligentes combinando sistemas modernos de automação residencial e predial com soluções luminotécnicas eficientes. Desenvolvemos projetos que unificam o controle de iluminação LED dimerizável, climatização (HVAC), persianas motorizadas e sistemas de áudio e vídeo em uma única interface intuitiva. Nosso foco é otimizar o conforto dos ocupantes e reduzir o consumo de energia através do desligamento automático e da adequação do nível de iluminação às normas técnicas.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 7: Trabalhos em Altura -->
+    <div id="modal-altura" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar modal">&times;</button>
+            <div class="modal-header">
+                <span class="modal-num">07</span>
+                <h3 data-i18n="modals.m7_title">Engenharia de Acesso e Trabalhos em Altura</h3>
+            </div>
+            <p class="modal-desc" data-i18n="modals.m7_desc">Intervenções técnicas verticais complexas realizadas por profissionais certificados com técnicas de acesso por corda.</p>
+            
+            <div class="modal-tabs">
+                <button class="modal-tab-btn active" data-tab="specs" data-i18n="modals.tab_specs">Especificações</button>
+                <button class="modal-tab-btn" data-tab="details" data-i18n="modals.tab_details">Como Fazemos</button>
+            </div>
+
+            <div class="modal-tab-content active" data-tab-content="specs">
+                <div class="modal-grid">
+                    <div class="modal-col">
+                        <h5 data-i18n="modals.m7_c1_title">Instalações Verticais</h5>
+                        <ul>
+                            <li data-i18n="modals.m7_c1_i1">Montagem de linhas de vida industriais e pontos de ancoragem certificados.</li>
+                            <li data-i18n="modals.m7_c1_i2">Instalações elétricas externas, cabos verticais e iluminação arquitetônica de fachadas.</li>
+                            <li data-i18n="modals.m7_c1_i3">Manutenção vertical em estruturas elevadas e chaminés sem a necessidade de andaimes.</li>
+                        </ul>
+                    </div>
+                    <div class="modal-col">
+                        <h5 data-i18n="modals.m7_c2_title">Vistorias e Laudos</h5>
+                        <ul>
+                            <li data-i18n="modals.m7_c2_i1">Vistorias técnicas fotográficas e relatórios de patologias em fachadas.</li>
+                            <li data-i18n="modals.m7_c2_i2">Técnicos com treinamentos específicos e conformidade total com a norma NR-35.</li>
+                            <li data-i18n="modals.m7_c2_i3">Emissão de relatórios técnicos de integridade estrutural e ART de serviços em altura.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-tab-content" data-tab-content="details">
+                <div class="modal-details-body">
+                    <p data-i18n="modals.m7_details_text">Oferecemos serviços especializados de acesso por corda (alpinismo industrial) para intervenções em locais de difícil acesso de forma rápida e segura. Nossa equipe possui certificações NR-35 e técnicas específicas para instalação de linhas de vida fixas e móveis, pontos de ancoragem certificados, manutenção predial vertical, limpeza e restauro de fachadas, pintura externa e fixação de equipamentos de telecomunicações e iluminação arquitetural em torres, chaminés e silos.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 8: PPCI e SST -->
+    <div id="modal-ppci" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar modal">&times;</button>
+            <div class="modal-header">
+                <span class="modal-num">08</span>
+                <h3 data-i18n="modals.m8_title">PPCI e Serviços de SST</h3>
+            </div>
+            <p class="modal-desc" data-i18n="modals.m8_desc">Regularização de segurança contra incêndios e conformidade com Engenharia de Segurança do Trabalho.</p>
+            
+            <div class="modal-tabs">
+                <button class="modal-tab-btn active" data-tab="specs" data-i18n="modals.tab_specs">Especificações</button>
+                <button class="modal-tab-btn" data-tab="details" data-i18n="modals.tab_details">Como Fazemos</button>
+            </div>
+
+            <div class="modal-tab-content active" data-tab-content="specs">
+                <div class="modal-grid">
+                    <div class="modal-col">
+                        <h5 data-i18n="modals.m8_c1_title">Prevenção contra Incêndio</h5>
+                        <ul>
+                            <li data-i18n="modals.m8_c1_i1">Elaboração, adequação e renovação de projetos de PPCI junto aos Bombeiros.</li>
+                            <li data-i18n="modals.m8_c1_i2">Instalação de sinalização de emergência, blocos de iluminação autónomos e extintores.</li>
+                            <li data-i18n="modals.m8_c1_i3">Implantação e teste de redes de hidrantes, mangueiras e detectores de fumaça.</li>
+                        </ul>
+                    </div>
+                    <div class="modal-col">
+                        <h5 data-i18n="modals.m8_c2_title">Segurança do Trabalho (SST)</h5>
+                        <ul>
+                            <li data-i18n="modals.m8_c2_i1">Laudos técnicos de segurança (LTCAT, PCMSO, PGR) e mapeamento de riscos operacionais.</li>
+                            <li data-i18n="modals.m8_c2_i2">Projetos de conformidade de máquinas e segurança física com norma NR-12.</li>
+                            <li data-i18n="modals.m8_c2_i3">Treinamentos corporativos de segurança e assessoria continuada para conformidade legal.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-tab-content" data-tab-content="details">
+                <div class="modal-details-body">
+                    <p data-i18n="modals.m8_details_text">Prestamos consultoria e assessoria especializada em engenharia de segurança contra incêndio e medicina ocupacional. Elaboramos, adequamos e acompanhamos a aprovação de Projetos de Proteção e Combate a Incêndio (PPCI) perante o Corpo de Bombeiros. Realizamos a instalação de redes de hidrantes, extintores, sinalizações fotoluminescentes e rotas de fuga. Desenvolvemos documentações ocupacionais críticas como o PGR (Programa de Gerenciamento de Riscos), PCMSO e LTCAT para garantir total conformidade legal.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notificações Toast -->
+    <div id="toastNotification" class="toast">
+        <span class="toast-icon">✓</span>
+        <span class="toast-message" data-i18n="toast.success">Mensagem enviada com sucesso!</span>
+    </div>
+
+    <!-- Botão WhatsApp Flutuante Animado -->
+    <a href="https://api.whatsapp.com/send?phone=555130620040" class="whatsapp-float pulse-anim" target="_blank" aria-label="Fale Conosco no WhatsApp" data-i18n-aria="whatsapp.aria">
+        <img src="img/icons/Whatsapp_icon.png" alt="WhatsApp Icon">
+        <span class="pulse-ring"></span>
+        <span class="whatsapp-badge">1</span>
+    </a>
+
+    <script src="js/translations.js" charset="utf-8"></script>
+    <script src="js/translate.js" charset="utf-8"></script>
+    <script src="js/main.js?v=2.0.0" charset="utf-8"></script>
+
+</body>
+
+</html>
